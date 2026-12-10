@@ -3,7 +3,7 @@
  "package": "smlibpy",
  "version": "1.0.0",
  "title": "مكتبة smlibpy للغة APL",
- "description": "مكتبة smlibpy للغة APL. كلمات عربية للغة APL تلف حزمة smlibpy.",
+ "description": "نمذجة CAD على نواة NURBS بأسماء عربية: المنحنيات والأجزاء.",
  "entry": "smlibpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
